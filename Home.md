@@ -1,1 +1,1 @@
-Welcome to the legionhub wiki!
+work in progress lol
